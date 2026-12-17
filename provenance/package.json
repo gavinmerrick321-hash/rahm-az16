@@ -1,0 +1,15 @@
+{
+  "packaged_date": "2026-10-24",
+  "baseline_date": "2026-10-19",
+  "archive_path": "archives/AZ16_public.zip",
+  "archive_sha256": "5d160449a6b41fba2c92012d0ee5b93a5e07f44e459f29523f6ce4df8816ec6d",
+  "archive_size_bytes": 109577,
+  "archive_url": "[private link removed]",
+  "archive_modified_time": "2026-10-19T13:47:32.605Z",
+  "evolution_log_url": "[private link removed]",
+  "evolution_log_modified_time": "2026-10-19T13:48:18.365Z",
+  "excerpt_note": "V12.2 text retrieved via Drive on 2026-10-24; new UTF-8 text excerpt, not a byte-exact native Google Docs export.",
+  "source_policy": "Public edition omits private links and bytecode. Source and research outputs unchanged.",
+  "trust_limit": "Hashes detect differences relative to this package, not author identity or independent attestation.",
+  "original_archive_sha256": "7e5e7e5317322495c3b6953cdf77a976a949e5e882d30c770d916a9899e56cbf"
+}
