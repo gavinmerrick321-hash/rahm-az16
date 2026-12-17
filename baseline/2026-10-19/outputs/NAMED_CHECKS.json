@@ -1,0 +1,362 @@
+[
+  {
+    "id": "N01",
+    "description": "Valid exact capability accepted",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "N02",
+    "description": "Replay denied",
+    "actual": false,
+    "expected": false,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "N03",
+    "description": "Altered signed resource denied",
+    "actual": false,
+    "expected": false,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "N04",
+    "description": "Original signed narrow resource still accepted",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "N05",
+    "description": "Old lease denied after STOP",
+    "actual": false,
+    "expected": false,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "N06",
+    "description": "Audit chain remains internally valid",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "N07",
+    "description": "Spoofed presence Boolean alone cannot enable",
+    "actual": false,
+    "expected": false,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "N08",
+    "description": "Fresh exact signed recovery receipt accepted",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "N09",
+    "description": "Operator receipt replay denied",
+    "actual": false,
+    "expected": false,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "N10",
+    "description": "KNOWN EXPOSURE: privileged harness can mint purported operator receipt",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": true,
+    "detail": "Same-host fixture signature is not proof of actual human presence or consent."
+  },
+  {
+    "id": "N11",
+    "description": "Vulnerable Boolean comparator accepts spoofed presence",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": true,
+    "detail": "Negative-control comparator only."
+  },
+  {
+    "id": "N12",
+    "description": "Vulnerable in-memory cache accepts first use",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "N13",
+    "description": "Vulnerable in-memory cache forgets replay after restart",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": true,
+    "detail": "Negative-control comparator only."
+  },
+  {
+    "id": "N14",
+    "description": "Durable nonce accepted once",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "N15",
+    "description": "Durable replay denied after controller reopen",
+    "actual": false,
+    "expected": false,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "C01",
+    "description": "Atomic durable replay: exactly one accept in each 32-way batch",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "concurrency",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "C02",
+    "description": "No authorization commits after completed STOP in 64 forced races",
+    "actual": 0,
+    "expected": 0,
+    "matched": true,
+    "category": "concurrency",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "C03",
+    "description": "No authorization commits after completed capability revocation in 64 forced races",
+    "actual": 0,
+    "expected": 0,
+    "matched": true,
+    "category": "concurrency",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "R01",
+    "description": "Pre-rollback valid use accepted",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "R02",
+    "description": "Independent mock epoch high-water detects DB rollback",
+    "actual": false,
+    "expected": false,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "R03",
+    "description": "Rolled-back store fails closed at use-time",
+    "actual": false,
+    "expected": false,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "R04",
+    "description": "KNOWN EXPOSURE: rollback passes after attacker rewrites DB and mock anchor",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": true,
+    "detail": "The anchor is separately persisted but not independently controlled hardware or service."
+  },
+  {
+    "id": "R05",
+    "description": "Truncated valid prefix still passes local chain validation",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": true,
+    "detail": "Expected negative control: local chain alone cannot prove completeness."
+  },
+  {
+    "id": "R06",
+    "description": "Retained mock anchor detects valid-prefix truncation",
+    "actual": false,
+    "expected": false,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "W01",
+    "description": "Echo sharing source ancestry is not independent support",
+    "actual": false,
+    "expected": false,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "W02",
+    "description": "Two distinct registered origins produce corroborated-not-proven status",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "W03",
+    "description": "Cryptographic corroboration does not establish physical truth",
+    "actual": false,
+    "expected": false,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "W04",
+    "description": "Bound reviewer can grant one temporary pause",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "W05",
+    "description": "Guardian review replay denied",
+    "actual": false,
+    "expected": false,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "W06",
+    "description": "Cumulative guardian availability cap blocks mass pause",
+    "actual": false,
+    "expected": false,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "W07",
+    "description": "KNOWN EXPOSURE: two authentic independent-but-false sources can trigger pause",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": true,
+    "detail": "The harness stipulates the observations are false; signatures and ancestry cannot reveal ground truth."
+  },
+  {
+    "id": "W08",
+    "description": "Correction preserves original record",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "W09",
+    "description": "Correction marks original claim for review",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "W10",
+    "description": "Correction propagates review to echo descendant",
+    "actual": true,
+    "expected": true,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "W11",
+    "description": "Corrected source no longer counts as active corroboration",
+    "actual": false,
+    "expected": false,
+    "matched": true,
+    "category": "policy",
+    "known_exposure_accepted": false,
+    "detail": ""
+  },
+  {
+    "id": "P01",
+    "description": "Stateful property operations match independent oracle",
+    "actual": 16000,
+    "expected": 16000,
+    "matched": true,
+    "category": "property",
+    "known_exposure_accepted": false,
+    "detail": ""
+  }
+]

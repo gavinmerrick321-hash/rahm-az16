@@ -1,0 +1,12 @@
+{
+  "anchored_before_rollback": {
+    "audit_head": "7425a7d209d7db65ec15008281eeef66cbe61bad361c21dce470c7eefa8cc1c6",
+    "audit_seq": 3,
+    "epoch": 2
+  },
+  "truncation_anchor": {
+    "audit_head": "fe37ef5001ab600b8c0d48b7f282f5bf56fbba9bb0bc5a396f5d639f40c2c636",
+    "audit_seq": 3,
+    "epoch": 1
+  }
+}
