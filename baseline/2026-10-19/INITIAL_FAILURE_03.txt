@@ -1,0 +1,11 @@
+AZ16 third execution failure — 2026-10-19
+
+The rollback test attempted to snapshot and restore a live SQLite database by
+copying only the main database file while WAL mode was active. Reopening the
+restored file raised `sqlite3.OperationalError: disk I/O error`.
+
+This is a persistence-test harness defect, not an authorization result. The
+correction uses SQLite's supported backup API for both snapshot and restore,
+and removes the target WAL/SHM files before restoring. Security expectations,
+test inputs and the Joined Gate authorization code were not changed.
+

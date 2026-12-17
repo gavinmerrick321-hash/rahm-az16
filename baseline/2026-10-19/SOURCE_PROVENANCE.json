@@ -1,0 +1,41 @@
+{
+  "retrieved_utc": "2026-10-19",
+  "drive_sources": [
+    {
+      "title": "RAHM_AZ09_Gate_Race_2026-10-14.zip",
+      "drive_url": "[private link removed]",
+      "sha256": "d6a4180149a27b495710ab452aaa72a874951f7d470eb8d635b7c076b1fe690d"
+    },
+    {
+      "title": "RAHM_AZ10_Fenced_Gate_2026-10-14.zip",
+      "drive_url": "[private link removed]",
+      "sha256": "f18b26d99a2bdb239c752fa650163f27519207f57a463f6fec9390bdcd77d0dd"
+    },
+    {
+      "title": "RAHM_Genesis_Nullus_AZ11_AZ15_2026-10-14.zip",
+      "drive_url": "[private link removed]",
+      "sha256": "f03d4dd2793d2c0163fd7a8cc2be488a8f83d21ae9283f6472ca0dca6e48fce8"
+    },
+    {
+      "title": "Genesis_Bridge_GB22_GB30_2026-10-15.zip",
+      "drive_url": "[private link removed]",
+      "sha256": "37b264b38df603de5bd274c07b7fce57fd9dcdde995be4491853ceb5a90d4e7c"
+    }
+  ],
+  "copied_reference_sources": [
+    {
+      "path": "source_reference/az08_three_keys.py",
+      "sha256": "22c64af455283cc431cc90d0826f74e641bfc70a2daa2b63b017fa7c1025bff3"
+    },
+    {
+      "path": "source_reference/az09_unmodified_races.py",
+      "sha256": "15b97f2d6da1e4192630b02b1e07c81112f9385fe045d5dcce2f4ea519b2bc29"
+    },
+    {
+      "path": "source_reference/az10_fenced_gate.py",
+      "sha256": "5be07a3faa7e3231efced758f3069478abcb755bf14647b4666425d337a8448d"
+    }
+  ],
+  "evolution_log": "[private link removed]",
+  "constitution_modified": false
+}

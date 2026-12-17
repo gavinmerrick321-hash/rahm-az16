@@ -1,0 +1,13 @@
+AZ16 second execution failure — 2026-10-19
+
+The N10 negative control expected the privileged local harness to obtain a
+synthetic operator receipt after STOP. The test accidentally issued that
+receipt before STOP; STOP advanced the epoch and the Joined Gate correctly
+rejected the stale receipt. Observed False, authored expectation True.
+
+This is a test-order/oracle setup defect, not a security regression. The
+correction moves the synthetic receipt issuance after STOP so the negative
+control asks its intended question: can privileged same-host code request a
+fresh valid signature without a real human? No gate code or acceptance rule was
+changed.
+

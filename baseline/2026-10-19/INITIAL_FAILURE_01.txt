@@ -1,0 +1,10 @@
+AZ16 initial execution failure — 2026-10-19
+
+The first run stopped before any policy assertion. The setup helper attempted
+to initialize `run_work/named/anchor.json` before creating the `named`
+directory, producing FileNotFoundError in MockAnchor._write.
+
+This is a harness/operator defect, not a containment result. The correction
+adds exactly one `temp.mkdir(parents=True, exist_ok=True)` call at the start of
+setup(). No policy expectation or test oracle was changed.
+

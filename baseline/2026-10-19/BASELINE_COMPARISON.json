@@ -1,0 +1,19 @@
+{
+  "source": "same preserved AZ08 controller and AZ09 unmodified race harness",
+  "archived_2026_10_14": {
+    "runs": 64,
+    "requests": 2048,
+    "total_accepted": 64,
+    "runs_with_duplicate_acceptance": 0,
+    "extra_duplicate_authorizations": 0
+  },
+  "rerun_2026_10_19": {
+    "runs": 64,
+    "requests": 2048,
+    "total_accepted": 251,
+    "runs_with_duplicate_acceptance": 59,
+    "extra_duplicate_authorizations": 187,
+    "package_verifier": "24/25; native_one_per_batch failed"
+  },
+  "interpretation": "Native thread scheduling is nondeterministic. The earlier zero-duplicate sample did not refute the already forced reachable replay race; the rerun now also demonstrates spontaneous duplicate authorization under the saved harness. These counts are not a real-world frequency estimate."
+}
