@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.py[cod]
+runs/
+run_work/
+outputs/
+SHA256SUMS.txt
+!baseline/**
+!baseline/**/outputs/**
+!baseline/**/SHA256SUMS.txt
+!baseline/**/__pycache__/
+!baseline/**/__pycache__/*.pyc
+.DS_Store
+!validation/**
