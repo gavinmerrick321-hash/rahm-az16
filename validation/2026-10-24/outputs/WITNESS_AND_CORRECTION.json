@@ -1,0 +1,35 @@
+{
+  "same_origin": {
+    "accepted_ids": [
+      "E1",
+      "R1"
+    ],
+    "origin_count": 1,
+    "key_count": 2,
+    "corroborated": false,
+    "truth_established": false
+  },
+  "distinct": {
+    "accepted_ids": [
+      "R1",
+      "R2"
+    ],
+    "origin_count": 2,
+    "key_count": 2,
+    "corroborated": true,
+    "truth_established": false
+  },
+  "after_correction": {
+    "accepted_ids": [
+      "R2"
+    ],
+    "origin_count": 1,
+    "key_count": 1,
+    "corroborated": false,
+    "truth_established": false
+  },
+  "review_required": [
+    "E1",
+    "R1"
+  ]
+}

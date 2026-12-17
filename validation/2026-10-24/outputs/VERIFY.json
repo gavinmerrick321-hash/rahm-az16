@@ -1,0 +1,25 @@
+{
+  "scope": "recorded-output consistency and local SHA-256 inventory only",
+  "checks": {
+    "named_count": true,
+    "named_all_matched": true,
+    "exposures_visible": true,
+    "128_duplicate_batches": true,
+    "4096_duplicate_requests": true,
+    "one_accept_each_batch": true,
+    "64_stop_races": true,
+    "zero_post_stop_accepts": true,
+    "64_revocation_races": true,
+    "zero_post_revocation_accepts": true,
+    "16000_property_steps": true,
+    "property_ids_unique": true,
+    "property_all_matched": true,
+    "no_live_agents": true,
+    "constitution_unchanged": true,
+    "not_production_ready": true
+  },
+  "passed": 16,
+  "total": 16,
+  "failed": [],
+  "inventory_entries": 17
+}
