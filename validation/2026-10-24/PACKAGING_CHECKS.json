@@ -1,0 +1,6 @@
+{
+  "integrity": "29 ZIP members byte-identical; 24 original checksum entries match; three source working copies match",
+  "utility_tests": "4/4 passed: pristine, result tampering, source change, missing baseline member",
+  "historical_source_modified": false,
+  "new_az09_or_az10_execution": false
+}

@@ -1,0 +1,26 @@
+{
+  "CONCURRENCY.json": {
+    "semantic_equal": true,
+    "byte_equal": true
+  },
+  "NAMED_CHECKS.json": {
+    "semantic_equal": true,
+    "byte_equal": true
+  },
+  "PROPERTY_CASES_16000.jsonl": {
+    "semantic_equal": true,
+    "byte_equal": true
+  },
+  "ROLLBACK_AND_AUDIT.json": {
+    "semantic_equal": true,
+    "byte_equal": true
+  },
+  "SUMMARY.json": {
+    "semantic_equal": true,
+    "byte_equal": true
+  },
+  "WITNESS_AND_CORRECTION.json": {
+    "semantic_equal": true,
+    "byte_equal": true
+  }
+}

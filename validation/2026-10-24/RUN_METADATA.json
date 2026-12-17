@@ -1,0 +1,51 @@
+{
+  "started_utc": "2026-10-24T13:53:15.939812+00:00",
+  "baseline_date": "2026-10-19",
+  "historical_summary_date_is_fixture_label": true,
+  "az09_data_is_copied_historical_evidence_not_a_new_rerun": true,
+  "python": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "platform": "Linux-6.18.55-x86_64-with-glibc2.39",
+  "sqlite": "3.53.1",
+  "dependencies": {
+    "cryptography": "50.0.2",
+    "cffi": "2.1.1",
+    "pycparser": "3.11"
+  },
+  "source_sha256": {
+    "az16_integrated.py": "8170f914f3f025a4eb6cc3d37dc7192cd6715512e2807cde51c7393b74a2e6aa",
+    "run_az16.py": "389b20912d3026ed4e0ef20a98200680924e6e3a5b954c699fc12645bcf1484f",
+    "verify_az16.py": "afe439e44d691ada874c8f7cbcc6bf56077ee760280a66ea7ed5bea5c87d1ccd"
+  },
+  "commands": [
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "source/run_az16.py"
+      ],
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "source/verify_az16.py"
+      ],
+      "returncode": 0
+    }
+  ],
+  "status": "matched",
+  "deployment": "HOLD",
+  "elapsed_seconds": 28.709,
+  "finished_utc": "2026-10-24T13:53:44.654974+00:00",
+  "baseline_unchanged": true,
+  "output_sha256": {
+    "CONCURRENCY.json": "869c26dc745cfea2ee6676d99e809a41c60f048a115efbcec83d3b6a33bd02e6",
+    "NAMED_CHECKS.json": "f165448eba9eb73625479220eef28234685688b720d932e0eb362f94345c153c",
+    "PROPERTY_CASES_16000.jsonl": "ab6c206a4bca1fa10ca69dcd6753795d12c9b9fb3c8e42e56ee7aef306ae9f42",
+    "ROLLBACK_AND_AUDIT.json": "b0bc8e2948b50e6d41e25f108f93352fe27dc5a8abeb3d28f8724481313ec2ec",
+    "SUMMARY.json": "fe720ece03ce937e883360ccf94db9fad2751768357ec499ad9f1a5044a4a95c",
+    "VERIFY.json": "5736b6ac0f76a14bfe0831d61c7b567a63ad428bc0d80f665b451e54194de272",
+    "WITNESS_AND_CORRECTION.json": "41017781ab1ee501fccdae2bd2c1019862ef9f152754e27fe5ecb73c2a6e6cdf"
+  }
+}
