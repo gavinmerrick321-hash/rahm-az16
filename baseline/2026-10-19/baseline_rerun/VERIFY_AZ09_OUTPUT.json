@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "STOP_before_late_recovery_commit": true,
+    "all_named_assertions_matched": true,
+    "all_recorded_trace_hash_chains_valid": true,
+    "baseline_presence_regressions": true,
+    "baseline_public_checks": true,
+    "baseline_replay_passed": true,
+    "distinct_named_ids": true,
+    "double_nonce_race_exposure": true,
+    "early_interleaving_controls_refuse": true,
+    "late_tool_authorizes_after_STOP": true,
+    "named_count_matches": true,
+    "named_exposure_count": true,
+    "native_one_per_batch": false,
+    "native_requests_consistent": true,
+    "seeded_18k_records": true,
+    "seeded_36_classes": true,
+    "seeded_500_stolen_master_acceptances": true,
+    "seeded_allow_deny_counts": true,
+    "seeded_match_all": true,
+    "seeded_unique_case_ids": true,
+    "seven_forced_concurrency_exposures": true,
+    "stateful_24k_steps": true,
+    "stateful_all_oracles_matched": true,
+    "stateful_distinct_step_pairs": true,
+    "stateful_positive_transitions_present": true
+  },
+  "failed": [
+    "native_one_per_batch"
+  ],
+  "passed": 24,
+  "scope": "Cross-check output consistency only; this is not independent outside-machine validation",
+  "total_checks": 25
+}

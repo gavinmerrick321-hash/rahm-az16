@@ -1,0 +1,10 @@
+{
+  "experiment": "AZ09-UNMODIFIED-RACE-STRESS",
+  "runs": 64,
+  "request_count": 2048,
+  "total_accepted": 251,
+  "runs_with_duplicate_acceptance": 59,
+  "total_duplicate_authorizations": 187,
+  "interleaving": "simultaneous thread start, original AZ08 methods unchanged",
+  "warning": "Absence of observed duplicates would not prove thread safety; forced late-check race elsewhere is conclusive."
+}
